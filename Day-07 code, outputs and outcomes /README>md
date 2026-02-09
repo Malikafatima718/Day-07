@@ -1,0 +1,114 @@
+Day-07
+code,outputs and outcomes
+ 1.Personal Details & Arithmetic (Day 2)
+Expected Outcome:
+To print personal details and do basic calculations using Python.
+
+Actual Outcome:
+Personal details printed properly and all the calculations gave correct answers.
+
+2.Even or Odd (Day 3)
+Expected Outcome:
+To check whether a number is even or odd.
+
+Actual Outcome:
+The program showed even or odd correctly for the numbers i entered
+
+3.Largest of Three Numbers (Day 3)
+Expected Outcome:
+To find the biggest number among three numbers.
+
+Actual Outcome:
+The program picked the correct largest number for different values.
+
+4.Pass or Fail (Day 3)
+Expected Outcome:
+To check pass or fail based on marks.
+
+Actual Outcome:
+The program showed pass for marks above 60 and fail for marks below 60.
+
+5.for loop and while loop  (Day 4)
+Expected Outcome:
+To print numbers from 1 to 6  using a loop.
+
+Actual Outcome:
+The numbers printed correctly from 1 to 6
+
+6.Multiplication Table (Day 4)
+Expected Outcome:
+To print the multiplication table of a number.
+
+Actual Outcome:
+The table printed correctly from 1 to 10 for the number I gave.
+
+7.Star Pattern (Day 4)
+Expected Outcome:
+To print a simple star pattern.
+
+Actual Outcome:
+The star pattern came properly based on how many rows I entered.
+
+8.Arithematic operations(Day-05)
+Expected outcomes:
+To print the arithematic operations of given numbers.
+
+Actual outcome:
+The program showed correct outputs.
+
+9.Factorial(Day-05)
+Expected Outcome:
+To check the factorial of given number.
+
+Actual Outcome:
+The program showed correct output of factorial of a number.
+
+10.Prime number (Day-05)
+Expected outcomes:
+To check if the given  number is prime or not prime.
+
+Actual outcomes:
+The program showed exact output.
+
+11.Minimum five logical python programs(day-06)
+Check even or odd 
+Expected Outcome:
+To check whether a number is even or odd.
+
+Actual Outcome:
+The program correctly told whether the number was evenor odd for my inputs.
+
+12.largest of three 
+Expected Outcome:
+To find the largest of three number.
+
+Actual Outcome:
+The result was correct for the numbers I tested.
+
+13.reverse of given Number 
+Expected Outcome:
+To check the reverse of given  number
+
+Actual Outcome:
+The program correctly showed reverse of given  numbers for different values.
+
+14.prime number check 
+Expected Outcome:
+To check if the number is prime.
+
+Actual Outcome:
+The program correctly showed if the number is prime or not.
+
+15.factorial
+Expected Outcome:
+To check the factorial of a number.
+
+Actual Outcome:
+The program correctly showed the factorial of the given number.
+
+16.Debug and correct given program (Day-06)
+Expected outcomes:
+To debug and correct the given program.
+
+Actual outcomes:
+The program correctly debugged and corrected the given program.
